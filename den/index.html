@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Заман Бала — Один день</title><meta name="robots" content="noindex"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%23d8437f' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;600;700;800&family=Rubik:wght@800&family=Sniglet:wght@800&display=swap">
+<style>*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--f);overflow-x:clip}
+h1,h2,h3{font-family:var(--fd);line-height:1.08;margin:0 0 .5em;text-wrap:balance;overflow-wrap:break-word}
+h1{font-size:clamp(34px,5vw,60px)}h2{font-size:clamp(27px,3.4vw,42px)}h3{font-size:21px;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit;text-underline-offset:.2em}svg{display:block}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+ul,ol,dl,dd{margin:0;padding:0;list-style:none}main:focus{outline:0}
+:focus-visible{outline:3px solid var(--focus,var(--ink));outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#000;padding:10px 16px}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.sec{padding:clamp(48px,7vw,96px) 0}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:start}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border:0;background:var(--btn);color:var(--btnink,#fff);font-weight:700;text-decoration:none;border-radius:var(--rb,99px);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:none}
+.wm{font:800 25px/.82 Sniglet,var(--fd);color:var(--logo,#d2508c);letter-spacing:.01em}
+.brand{display:inline-flex;align-items:center;gap:2px;text-decoration:none;flex:none}.brand .kid{width:50px;margin:-4px 0}
+.kid{width:100%;height:auto;overflow:visible}.obj{width:100%;height:auto}
+.lang{display:flex;flex:none}.lang button{border:0;background:none;min-width:44px;min-height:44px;padding:0 10px;font-weight:700;font-size:15px;border-radius:var(--rb,99px)}
+.lang [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.menu{display:flex;flex-wrap:wrap}.menu>li{position:relative}.menu a{display:flex;align-items:center;min-height:44px;padding:0 13px;text-decoration:none;font-weight:600;font-size:16px;white-space:nowrap}
+.menu ul{position:absolute;left:0;top:100%;background:#fff;color:#2a1a3a;padding:8px;border-radius:var(--rs,16px);box-shadow:0 12px 30px #2a1a3a30;display:none;z-index:30}
+.menu .sub:hover ul,.menu .sub:focus-within ul{display:block}.menu ul a:hover{text-decoration:underline}
+.burger{display:none;border:0;background:var(--ink);color:var(--bg);font-weight:700;min-height:44px;padding:0 18px;border-radius:var(--rb,99px)}
+.pic{background:var(--c);border-radius:var(--rp,24px);display:grid;place-items:center;overflow:hidden}.pic .obj{width:62%}
+.todo{opacity:.78;font-style:italic}.note{font-size:15px;opacity:.85;margin-top:18px}.cta{margin-top:36px}.big{font-size:22px}
+.facts{background:var(--card);padding:clamp(22px,3vw,36px);border-radius:var(--rp,24px)}.facts h2{font-size:26px}
+.facts dl>div,.cont>div{padding:13px 0;border-bottom:2px solid var(--line)}.facts dl>div:last-child,.cont>div:last-child{border:0}
+dt{font-size:15px;opacity:.8}dd{font-weight:700;font-size:18px}.cont dd{font-size:clamp(19px,2vw,24px)}
+.vals,.staff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px}.staff{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.vals .pic,.staff .pic{aspect-ratio:4/3;margin-bottom:16px}.vals .pic .obj,.staff .pic .obj{width:46%}.portrait{aspect-ratio:1;max-width:440px;width:100%}
+.path li{padding:13px 0;border-bottom:2px solid var(--line);display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.steps .obj{width:110px;margin-bottom:14px}.steps a{font-weight:700;display:inline-block;padding:8px 0}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px}.ncard{text-decoration:none;display:block}.ncard .pic{aspect-ratio:3/2}.ncard .pic .obj{width:42%}.ncard time{display:block;font-size:15px;margin:14px 0 4px}.ncard:hover h3{text-decoration:underline}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}.chips button{border:2px solid var(--ink);background:none;min-height:46px;padding:0 18px;font-weight:700;border-radius:var(--rb,99px)}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.rooms{display:grid;gap:52px}.rh{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:baseline;margin-bottom:16px}.rh h2{margin:0}.rh p{margin:0}
+.shots{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px}.shot{border:0;padding:0;background:var(--c);height:clamp(150px,22vw,280px);display:grid;place-items:center;overflow:hidden;border-radius:var(--rp,24px)}
+.shot .obj{width:auto;height:74%;transition:transform .25s}.s1 .obj{height:150%;transform:translate(14%,16%)}.s2 .obj{height:115%;transform:rotate(-14deg)}.shot:hover .obj{transform:scale(1.07)}
+.att{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.att a{display:flex;align-items:center;min-height:72px;padding:10px 0;border-bottom:2px solid var(--line);font-weight:700;font-size:19px;text-decoration:none}.att a:hover{text-decoration:underline}
+.docs{background:var(--card);border-radius:var(--rp,24px);padding:10px 26px}.docs summary{font-weight:700;font-size:20px;padding:14px 0;cursor:pointer}.docs li{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:2px solid var(--line)}.docs .obj{width:36px;flex:none}.docs em{margin-left:auto;font-style:normal;font-weight:700;font-size:15px}
+.empty{font-size:20px;padding:36px;background:var(--card);border-radius:var(--rp,24px);max-width:none}
+form label{display:block;font-weight:700;margin:14px 0 6px}input,textarea{width:100%;padding:12px 14px;border:2px solid var(--ink);background:#fff;color:#2a1a3a;border-radius:14px}form .btn{margin-top:18px}
+.map{position:relative;display:block;min-height:360px;border-radius:var(--rp,24px);overflow:hidden;color:#2a1a3a;text-decoration:none}.map>svg{position:absolute;inset:0;width:100%;height:100%}.m0{fill:#f3ead9}.m1{fill:#7cc7e8}.m2{fill:#fff}.m3{fill:#f7b4d0}
+.pin{position:absolute;left:62%;top:50%;transform:translate(-50%,-62%);text-align:center;width:210px}.pin .obj{width:92px;margin:auto}.pin b{display:inline-block;background:#fff;padding:6px 12px;border-radius:12px;font-size:15px;line-height:1.3}.map .btn{position:absolute;left:18px;bottom:18px}
+dialog{border:0;padding:20px;border-radius:28px;width:min(680px,100% - 32px);text-align:center;background:#fff;color:#2a1a3a}dialog::backdrop{background:#2a1a3acc}dialog .pic{aspect-ratio:4/3}dialog p{margin:14px auto;font-weight:700;font-size:20px}
+.fl{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:32px}.fl a{display:inline-flex;align-items:center;min-height:40px}.fl h3{font-size:18px}.fb{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:32px;font-size:15px;align-items:center}
+@media(max-width:1080px){.burger{display:block}.navbox{display:none}.open .navbox{display:block}.menu{display:block}.menu ul{position:static;display:block;box-shadow:none;background:none;color:inherit;padding:0 0 0 18px}.menu>li>a{font-size:20px}}
+@media(max-width:760px){.two,.att{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.steps li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px}.steps .obj{width:76px}.fl{grid-template-columns:repeat(2,minmax(0,1fr))}.shots{grid-template-columns:1fr 1fr}.s0{grid-column:1/-1}.path li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+h3{overflow-wrap:normal}.ncard h3{overflow-wrap:break-word}
+/* Один день */
+:root{--f:Geologica,sans-serif;--fd:Geologica,sans-serif;--bg:#fff6e6;--ink:#1c2458;--btn:#1c2458;--card:#ffffffb8;--line:#1c245829;--logo:#c22f74;--rb:14px;--rp:18px}
+h1,h2{font-weight:800;letter-spacing:-.025em}
+.top{position:fixed;inset:14px 0 auto;z-index:20;pointer-events:none}.top .wrap{display:flex;align-items:center;gap:12px;background:#fff;border-radius:22px;padding:8px 16px;pointer-events:auto;box-shadow:0 8px 30px #1c245822}.navbox{margin-left:auto}.menu a{padding:0 11px;font-size:15.5px}.menu [aria-current=page]{color:#c22f74}
+.clock{width:52px;flex:none}.clock line{stroke-linecap:round;transform-origin:50px 50px;transition:transform .5s}.now{font-weight:800;min-width:52px;font-variant-numeric:tabular-nums}
+.hero{position:relative;min-height:min(860px,100svh);background:linear-gradient(#8fd6f7,#ffe3b3 62%);overflow:hidden;padding:128px 0 0}.hero .wrap{position:relative;z-index:3}.hero h1{font-size:clamp(40px,7vw,96px);max-width:11ch;line-height:.98;margin-bottom:.25em}.hero .lead{font-size:20px;max-width:34ch}
+.scene{position:absolute;inset:auto 0 0;width:100%;height:78%;z-index:1}.hero .kid{position:absolute;z-index:4;right:max(6vw,(100vw - 1240px)/2 + 40px);bottom:3%;width:clamp(170px,23vw,310px)}
+.hf{animation:sw 1.5s ease-in-out infinite alternate}.hb{animation:sw 1.5s ease-in-out infinite alternate}@keyframes sw{from{transform:translate(-9px,3px) rotate(-3deg)}to{transform:translate(9px,-3px) rotate(3deg)}}.hoop{transform-origin:150px 212px}
+.hour{padding:clamp(56px,7vw,104px) 0;background:linear-gradient(var(--s1),var(--s2))}.hour>.wrap{display:grid;grid-template-columns:190px minmax(0,1fr);gap:clamp(18px,4vw,64px)}.hr{font-weight:800;font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-.04em;position:sticky;top:120px;align-self:start}
+.night{color:#fff;--ink:#fff;--card:#ffffff1c;--line:#ffffff3d;--btn:#ffd84d;--btnink:#1c2458;--focus:#ffd84d;--c0:#fff}
+.gl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.gl article{background:#fff;border-radius:18px 18px 18px 18px;padding:18px}.gl .pic{aspect-ratio:1;margin-bottom:16px}.gl p{margin:0;font-size:16px}
+.lst a{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:center;text-decoration:none;padding:16px 0;border-top:2px solid var(--line)}.lst .pic{aspect-ratio:1}.lst .pic .obj{width:78%}.lst h3{font-size:clamp(22px,2.6vw,32px);margin-bottom:.2em}.lst p{margin:0}.lst a:hover h3{text-decoration:underline}
+.meals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 30px;background:#fff;border-radius:18px;padding:22px 10px}.meals li{text-align:center;font-weight:700;padding:0 6px}.meals .obj{width:min(110px,80%);margin:0 auto 8px;background:#ffd84d;border-radius:50%;padding:10px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.tiles a{text-decoration:none;font-weight:700}.tiles .pic{aspect-ratio:4/3;margin-bottom:8px}.tiles .pic .obj{width:48%}.tiles a:first-child{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column}.tiles a:first-child .pic{flex:1;aspect-ratio:auto}
+.phead{background:linear-gradient(#8fd6f7,#ffe3b3);padding:136px 0 0;overflow:hidden}.phead .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;min-height:250px}.phead .wrap>div{padding-bottom:44px}.phead h1{margin-bottom:.25em}.phead p{font-size:20px;margin:0}.phead .obj{width:250px;flex:none;margin-bottom:-22px}
+.tint{background:#cdebf8}.foot{background:#141a42;color:#fff;padding:0 0 32px;--focus:#fff}.foot .wm{color:#f59cc2}
+.chips button{background:#fff8}
+@media(max-width:1180px){.burger{display:block}.navbox{display:none}.open .navbox{display:block;position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border-radius:22px;padding:14px;max-height:78vh;overflow:auto}.top .wrap{position:relative}.menu{display:block}.menu ul{position:static;display:block;box-shadow:none;padding:0 0 0 18px}.top .lang{margin-left:auto}}
+@media(max-width:860px){.hour>.wrap{grid-template-columns:minmax(0,1fr)}.hr{position:static}.gl{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:760px;padding-top:112px}.phead .obj{width:130px}.phead .wrap{min-height:200px}}
+@media(max-width:520px){.now,.brand .kid{display:none}.top .wrap{gap:6px;padding:6px 10px;width:calc(100% - 20px)}.clock{width:42px}.wm{font-size:21px}.burger{padding:0 13px}.meals{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 0}.lst a{grid-template-columns:76px minmax(0,1fr);gap:16px}.phead .obj{display:none}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.lang button{padding:0 6px;min-width:42px}}
+@media(max-width:520px){.gl{gap:10px}.gl article{padding:12px}.gl h3{font-size:18px}}
+</style></head><body><a class="skip" href="#main">К содержанию</a><div id="app"></div><dialog id="zoom"></dialog>
+<script>
+/* Рисунки. Всё нарисовано кодом по мотивам логотипа: мальчик с обручем и предметы сада. */
+const PK = '#e0689f', TE = '#4db8ae', YE = '#ffd84d', OR = '#f58a3c', GR = '#4fae5a', VI = '#8f74d6', BL = '#3d8fd9',
+  SK = '#c98a5e', HR = '#3b2418', IN = '#2a1a3a', WH = '#fff';
+
+/* Мальчик. Обруч разбит на две дуги: задняя — за телом, передняя — перед ним. */
+const kidBody = `
+<path d="M132 262 121 330M170 262 184 330" stroke="${SK}" stroke-width="21" stroke-linecap="round"/>
+<path d="M98 342q0-15 17-15 17 0 18 15zM172 342q1-15 18-15 17 0 18 15z" fill="${PK}"/>
+<path d="M110 220h82l10 54q-22 7-43 0l-8-20-8 20q-21 7-43 0z" fill="${TE}"/>
+<g class="arm-l"><path d="M118 156Q82 172 62 128" stroke="${SK}" stroke-width="17" stroke-linecap="round" fill="none"/><path d="M121 154 101 163" stroke="${YE}" stroke-width="27" stroke-linecap="round"/></g>
+<g class="arm-r"><path d="M183 156Q222 170 242 124" stroke="${SK}" stroke-width="17" stroke-linecap="round" fill="none"/><path d="M180 154 201 162" stroke="${YE}" stroke-width="27" stroke-linecap="round"/></g>
+<path d="M140 124h22v22h-22z" fill="#b87a50"/>
+<path d="M112 146q39-16 78 0l5 82q-44 10-88 0z" fill="${YE}"/>
+<g fill="${HR}"><circle cx="108" cy="76" r="20"/><circle cx="116" cy="52" r="21"/><circle cx="138" cy="38" r="22"/><circle cx="164" cy="38" r="22"/><circle cx="186" cy="53" r="21"/><circle cx="194" cy="77" r="19"/><circle cx="150" cy="58" r="34"/></g>
+<circle cx="110" cy="96" r="9" fill="${SK}"/><circle cx="192" cy="96" r="9" fill="${SK}"/>
+<path d="M113 88q0-28 38-28t38 28q0 45-38 45t-38-45z" fill="${SK}"/>
+<g fill="${HR}"><circle cx="126" cy="64" r="12"/><circle cx="147" cy="60" r="13"/><circle cx="169" cy="62" r="13"/></g>
+<circle cx="136" cy="93" r="4.6" fill="${IN}"/><circle cx="166" cy="93" r="4.6" fill="${IN}"/>
+<circle cx="126" cy="106" r="7" fill="#e58d78" opacity=".6"/><circle cx="176" cy="106" r="7" fill="#e58d78" opacity=".6"/>
+<path d="M138 107q13 15 26 0z" fill="#fff" stroke="${IN}" stroke-width="2.5" stroke-linejoin="round"/>`;
+const kid = (hoop = true) => `<svg class="kid" viewBox="0 0 300 350" fill="none" aria-hidden="true">
+${hoop ? `<path class="hoop hb" d="M14 212A137 34 0 0 1 288 212" stroke="#b83c78" stroke-width="11"/>` : ''}${kidBody}
+${hoop ? `<path class="hoop hf" d="M14 212A137 34 0 0 0 288 212" stroke="${PK}" stroke-width="12"/>` : ''}</svg>`;
+
+/* Предметы, поле 200×200 */
+const O = {
+  bowl: `<path d="M70 70q-10-14 0-26M100 64q-10-14 0-26M130 70q-10-14 0-26" stroke="${WH}" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M30 92h140q0 66-54 72H84q-54-6-54-72z" fill="${BL}"/><ellipse cx="100" cy="92" rx="70" ry="15" fill="#fff3d6"/><circle cx="78" cy="90" r="8" fill="${GR}"/><circle cx="104" cy="94" r="9" fill="${YE}"/><circle cx="128" cy="89" r="7" fill="#e5533d"/><path d="M36 116q64 22 128 0" stroke="${WH}" stroke-width="6" fill="none"/>`,
+  robot: `<path d="M100 40V22" stroke="${IN}" stroke-width="6"/><circle cx="100" cy="19" r="9" fill="${YE}"/><rect x="58" y="40" width="84" height="58" rx="16" fill="#e9e2ff"/><rect x="70" y="54" width="60" height="28" rx="14" fill="${IN}"/><circle cx="87" cy="68" r="6" fill="${YE}"/><circle cx="113" cy="68" r="6" fill="${YE}"/><rect x="52" y="104" width="96" height="58" rx="12" fill="${WH}"/><circle cx="78" cy="132" r="13" fill="${PK}"/><path d="M78 124v8h7" stroke="#fff" stroke-width="4" fill="none"/><path d="M102 122h34M102 134h34M102 146h22" stroke="${VI}" stroke-width="6" stroke-linecap="round"/><path d="M52 118q-28 4-24 32M148 118q28-4 24-30" stroke="${IN}" stroke-width="9" stroke-linecap="round" fill="none"/><circle cx="74" cy="172" r="14" fill="${IN}"/><circle cx="126" cy="172" r="14" fill="${IN}"/><circle cx="74" cy="172" r="5" fill="${YE}"/><circle cx="126" cy="172" r="5" fill="${YE}"/>`,
+  sand: `<path d="M24 128h152l-12 46H36z" fill="#b9743a"/><path d="M30 130q20-40 48-28 14-34 42-14 34-4 50 42z" fill="#ffe0a0"/><path d="M52 122q18-12 34 0t34 0 34 0" stroke="#e5b45c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M118 92l-8-46h50l-8 46z" fill="${PK}"/><path d="M110 46q25-34 50 0" stroke="${IN}" stroke-width="5" fill="none"/><path d="M66 100 48 52" stroke="${TE}" stroke-width="8" stroke-linecap="round"/><path d="M36 62q-6-24 8-34 18 6 18 28z" fill="${TE}"/><path d="M92 104l5 9 10 1-7 7 2 10-10-5-9 5 2-10-8-7 11-1z" fill="${OR}"/>`,
+  salt: `<circle cx="100" cy="104" r="82" fill="#ffb27a" opacity=".45"/><path d="M58 154 46 104l22-44 34-24 38 22 18 46-14 50z" fill="#ff9d6b"/><path d="M68 60l34 32 38-34M102 92l-14 62M102 92l56 12M46 104l56-12" stroke="#ffd2b0" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M68 60l34 32-56 12z" fill="#ffc29b"/><rect x="48" y="152" width="106" height="20" rx="8" fill="#6d4028"/>`,
+  speech: `<path d="M26 40h104q14 0 14 14v48q0 14-14 14H76l-28 24v-24H26q-12 0-12-14V54q0-14 12-14z" fill="${YE}"/><path d="M122 92h48q14 0 14 14v36q0 14-14 14h-4v20l-24-20h-20q-14 0-14-14v-36q0-14 14-14z" fill="${PK}"/><text x="78" y="98" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="800" font-size="54" fill="${IN}">Ә</text><text x="146" y="138" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="800" font-size="36" fill="#fff">Р</text>`,
+  dance: `<path d="M40 30q60 26 52 78M160 26q-50 30-44 76" stroke="${WH}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M66 84q38 6 38 40 0 40-24 52-20 4-24-22-4-40 10-70z" fill="${PK}"/><path d="M134 80q-36 8-34 42 2 40 26 52 20 2 22-24 2-40-14-70z" fill="#f08fb9"/><path d="M70 100q16 0 22 16M130 96q-14 2-20 18" stroke="${WH}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M92 58q-24-22-28 0t28 0q24-22 28 0t-28 0z" fill="${WH}"/>`,
+  blocks: `<g transform="translate(-6 0)"><rect x="24" y="104" width="68" height="68" rx="9" fill="${BL}"/><rect x="98" y="104" width="68" height="68" rx="9" fill="${GR}"/><rect x="62" y="32" width="68" height="68" rx="9" fill="${PK}" transform="rotate(-5 96 66)"/><g font-family="Rubik,sans-serif" font-weight="800" font-size="44" fill="#fff" text-anchor="middle"><text x="58" y="154">З</text><text x="132" y="154">Б</text><text x="95" y="82" transform="rotate(-5 96 66)">Ә</text></g></g>`,
+  house: `<path d="M22 172V88l78-52 78 52v84z" fill="#fff3d6"/><path d="M10 92l90-62 90 62" stroke="${PK}" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="82" y="118" width="38" height="54" rx="19" fill="${TE}"/><rect x="38" y="106" width="30" height="30" rx="5" fill="${YE}"/><rect x="134" y="106" width="30" height="30" rx="5" fill="${YE}"/><circle cx="100" cy="82" r="13" fill="${OR}"/><path d="M8 173h184" stroke="${GR}" stroke-width="12" stroke-linecap="round"/>`,
+  medical: `<path d="M72 60V46q0-12 12-12h32q12 0 12 12v14" stroke="${IN}" stroke-width="9" fill="none"/><rect x="28" y="58" width="144" height="106" rx="18" fill="${WH}"/><path d="M100 82v58M71 111h58" stroke="#e5533d" stroke-width="20" stroke-linecap="round"/>`,
+  music: `<path d="M74 142V52l78-18v88" stroke="${IN}" stroke-width="10" fill="none" stroke-linejoin="round"/><path d="M74 74l78-18" stroke="${IN}" stroke-width="10"/><ellipse cx="58" cy="146" rx="23" ry="17" fill="${PK}"/><ellipse cx="136" cy="126" rx="23" ry="17" fill="${TE}"/><circle cx="36" cy="60" r="8" fill="${YE}"/><circle cx="176" cy="164" r="8" fill="${YE}"/>`,
+  tree: `<path d="M90 150h20v26H90z" fill="#8a5330"/><path d="M100 26l34 44h-16l30 40h-18l34 44H36l34-44H52l30-40H66z" fill="${GR}"/><path d="M74 78q26 14 50 0M60 118q40 20 80 0" stroke="${YE}" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="88" cy="102" r="7" fill="${PK}"/><circle cx="118" cy="106" r="7" fill="${OR}"/><circle cx="72" cy="140" r="7" fill="${WH}"/><circle cx="104" cy="142" r="7" fill="${PK}"/><circle cx="134" cy="138" r="7" fill="${BL}"/><path d="M100 8l6 13 14 1-11 9 4 14-13-8-13 8 4-14-11-9 14-1z" fill="${YE}"/>`,
+  bus: `<rect x="18" y="56" width="164" height="92" rx="20" fill="${YE}"/><rect x="32" y="72" width="34" height="32" rx="6" fill="#dff4ff"/><rect x="74" y="72" width="34" height="32" rx="6" fill="#dff4ff"/><rect x="116" y="72" width="50" height="32" rx="6" fill="#dff4ff"/><path d="M18 120h164" stroke="${PK}" stroke-width="8"/><circle cx="58" cy="150" r="19" fill="${IN}"/><circle cx="142" cy="150" r="19" fill="${IN}"/><circle cx="58" cy="150" r="7" fill="#fff"/><circle cx="142" cy="150" r="7" fill="#fff"/>`,
+  cup: `<path d="M52 44H26q0 46 36 48M148 44h26q0 46-36 48" stroke="${OR}" stroke-width="10" fill="none"/><path d="M50 32h100q0 82-50 88-50-6-50-88z" fill="${YE}"/><path d="M92 118h16v28H92z" fill="${OR}"/><rect x="64" y="144" width="72" height="24" rx="8" fill="${PK}"/><path d="M100 48l7 14 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#fff"/>`,
+  sun: `<g stroke="${OR}" stroke-width="10" stroke-linecap="round"><path d="M100 18v20M100 162v20M18 100h20M162 100h20M42 42l14 14M144 144l14 14M158 42l-14 14M56 144l-14 14"/></g><circle cx="100" cy="100" r="46" fill="${YE}"/><circle cx="86" cy="94" r="5" fill="${IN}"/><circle cx="114" cy="94" r="5" fill="${IN}"/><path d="M84 110q16 16 32 0" stroke="${IN}" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+  folder: `<path d="M22 56q0-12 12-12h42l16 18h74q12 0 12 12v78q0 12-12 12H34q-12 0-12-12z" fill="${OR}"/><path d="M48 36h92v70H48z" fill="#fff"/><path d="M60 54h66M60 68h66M60 82h40" stroke="#b9b2c9" stroke-width="6" stroke-linecap="round"/><path d="M22 92h156v60q0 12-12 12H34q-12 0-12-12z" fill="${YE}"/>`,
+  people: `<circle cx="62" cy="72" r="24" fill="${SK}"/><path d="M38 68q0-28 24-28t24 28q-24-14-48 0z" fill="${HR}"/><path d="M22 168q0-62 40-62t40 62z" fill="${PK}"/><circle cx="138" cy="72" r="24" fill="#e3ad83"/><path d="M114 84q-6-46 24-46t24 46q-2-24-24-28-22 4-24 28z" fill="#5a3520"/><path d="M98 168q0-62 40-62t40 62z" fill="${TE}"/>`,
+  chick: `<ellipse cx="100" cy="118" rx="58" ry="52" fill="${YE}"/><circle cx="100" cy="70" r="36" fill="${YE}"/><path d="M92 36q8-22 14 0" stroke="${OR}" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="87" cy="68" r="5" fill="${IN}"/><circle cx="113" cy="68" r="5" fill="${IN}"/><path d="M90 78h20l-10 13z" fill="${OR}"/><path d="M48 112q-20 12-6 30 14-4 20-18zM152 112q20 12 6 30-14-4-20-18z" fill="${OR}"/><path d="M82 168v14M118 168v14" stroke="${OR}" stroke-width="7" stroke-linecap="round"/>`,
+  tulip: `<path d="M100 100v80" stroke="${GR}" stroke-width="10" stroke-linecap="round"/><path d="M100 170q-52-4-52-56 44 6 52 56zM100 170q48-8 48-50-40 6-48 50z" fill="${GR}"/><path d="M60 40l22 20 18-34 18 34 22-20q14 74-40 76-54-2-40-76z" fill="${PK}"/><path d="M100 26l18 34q2 38-18 56-20-18-18-56z" fill="#f59cc2"/>`,
+  tumar: `<path d="M30 30q70 44 140 0" stroke="${YE}" stroke-width="8" fill="none"/><path d="M100 48l66 84H34z" fill="${VI}"/><path d="M100 72l38 48H62z" fill="${YE}"/><path d="M100 90l18 24H82z" fill="${PK}"/><path d="M56 134v26M86 134v36M114 134v36M144 134v26" stroke="${YE}" stroke-width="7" stroke-linecap="round"/><g fill="${PK}"><circle cx="56" cy="164" r="8"/><circle cx="86" cy="174" r="8"/><circle cx="114" cy="174" r="8"/><circle cx="144" cy="164" r="8"/></g>`,
+  apple: `<path d="M100 66q-46-26-62 18-10 60 38 88 14 6 24-2 10 8 24 2 48-28 38-88-16-44-62-18z" fill="#e5533d"/><path d="M100 66q-2-24 10-38" stroke="#6d4028" stroke-width="8" stroke-linecap="round" fill="none"/><path d="M108 48q14-26 44-20-10 28-44 20z" fill="${GR}"/><path d="M60 90q-8 20 0 38" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".7"/>`,
+  milk: `<path d="M56 44h72l-8 126H64z" fill="#fff"/><path d="M59 82h66l-5 88H64z" fill="#f7b4d0"/><path d="M104 96 126 18h22" stroke="${TE}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="148" cy="150" r="26" fill="#b9743a"/><circle cx="140" cy="142" r="4" fill="#ffe0a0"/><circle cx="154" cy="154" r="4" fill="#ffe0a0"/><circle cx="156" cy="138" r="4" fill="#ffe0a0"/>`,
+  star: `<path d="M100 20l24 52 56 6-42 38 12 56-50-28-50 28 12-56-42-38 56-6z" fill="${YE}"/><circle cx="84" cy="96" r="6" fill="${IN}"/><circle cx="116" cy="96" r="6" fill="${IN}"/><path d="M84 114q16 14 32 0" stroke="${IN}" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+};
+const art = (k) => `<svg class="obj" viewBox="0 0 200 200" fill="none" aria-hidden="true">${O[k] || O.star}</svg>`;
+
+/* Общие тексты и логика трёх демо: языки, страницы, альбомы, аттестация, новости. Внешний вид задаёт тема (Theme). */
+const S = { lang: 'ru', album: null, year: {}, extraNews: [] };
+try { S.lang = localStorage.getItem('zb-lang') || 'ru'; } catch (e) {}
+const L = (kk, ru) => (S.lang === 'kk' ? kk : ru);
+const t = (o) => (o ? L(o[0], o[1]) : '');
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const map = (a, f) => a.map(f).join('');
+
+const INSTA = 'https://www.instagram.com/zamanbala.aktau/';
+const MAP = 'https://2gis.kz/aktau/search/' + encodeURIComponent('17 микрорайон, 65');
+const NAME = ['«Заман Бала» балабақшасы', 'Детский сад «Заман Бала»'];
+const ADDR = ['Ақтау, 17 шағын аудан, 65 ғимарат', 'Актау, 17 мкр, здание 65'];
+
+const NAV = {
+  about: ['Біз туралы', 'О нас'], founder: ['Негізін қалаушы', 'Основатель'], team: ['Біздің мамандар', 'Специалисты'],
+  groups: ['Топтар', 'Группы'], clubs: ['Үйірмелер', 'Кружки'], infrastructure: ['Инфрақұрылым', 'Инфраструктура'],
+  events: ['Іс-шаралар', 'Мероприятия'], news: ['Жаңалықтар', 'Новости'], parents: ['Ата-аналарға', 'Родителям'],
+  attestation: ['Мемлекеттік аттестация', 'Госаттестация'], contact: ['Байланыс', 'Контакты'], admin: ['Қызметкерлерге кіру', 'Вход для сотрудников'],
+};
+const MENU = [['about', ['about', 'founder', 'team']], ['groups'], ['clubs'], ['infrastructure'], ['events', ['events', 'news']], ['parents', ['parents', 'attestation']], ['contact']];
+
+/* Пять преимуществ — в тех же цветах, что и кружки в шапке профиля */
+const FEATS = [
+  { c: OR, a: 'bowl', to: 'infrastructure', n: ['4 мезгілдік тағам', '4-разовое питание'], d: ['Балалар күніне төрт рет тамақтанады. Ас мәзірі Instagram парақшамызда.', 'Дети едят четыре раза в день. Меню публикуем в Instagram.'] },
+  { c: TE, a: 'blocks', to: 'groups', n: ['Қазақ және орыс топтары', 'Казахские и русские группы'], d: ['Балаңызға ыңғайлы тілді таңдайсыз.', 'Вы выбираете язык, на котором ребёнку удобно.'] },
+  { c: VI, a: 'robot', to: 'clubs', n: ['Робототехника және құм терапиясы', 'Робототехника и песочная терапия'], d: ['Құрастыру ойлауды, ал құммен ойнау қол моторикасын дамытады.', 'Сборка моделей развивает мышление, а игры с песком — мелкую моторику.'] },
+  { c: BL, a: 'salt', to: 'infrastructure', n: ['Тұз шахтасы', 'Соляная шахта'], d: ['Балабақшаның ішіндегі тұз бөлмесі.', 'Соляная комната прямо в детском саду.'] },
+  { c: YE, a: 'dance', to: 'clubs', n: ['Логопед және хореография', 'Логопед и хореография'], d: ['Анық сөйлеу мен әдемі қимылға маман үйретеді.', 'Чистой речи и красивым движениям учат специалисты.'] },
+];
+const GROUPS = [
+  { a: 'chick', c: YE, n: ['Балапан', 'Балапан'], m: ['Құстың кішкентай төлі', 'Птенец'] },
+  { a: 'tulip', c: PK, n: ['Жауқазын', 'Жауқазын'], m: ['Көктемнің алғашқы гүлі', 'Первый весенний цветок'] },
+  { a: 'tumar', c: VI, n: ['Тұмар', 'Тұмар'], m: ['Баланы қорғайтын бойтұмар', 'Оберег для ребёнка'] },
+  { a: 'star', c: BL, n: ['Балдәурен', 'Балдәурен'], m: ['Балалықтың тәтті шағы', 'Счастливая пора детства'] },
+];
+const ASK = ['Жасы мен тілін нақтылаймыз', 'Возраст и язык группы уточним'];
+
+const ALBUMS = {
+  clubs: { lead: ['Баланың қабілеті мен қызығушылығын дамытатын сабақтар.', 'Занятия, которые развивают способности и интересы ребёнка.'], items: [
+    { k: 'robo', a: 'robot', c: VI, n: ['Робототехника', 'Робототехника'], d: ['Балалар модель құрастырып, оның қалай қозғалатынын көреді.', 'Дети собирают модели и видят, как они начинают двигаться.'] },
+    { k: 'sand', a: 'sand', c: OR, n: ['Құм терапиясы', 'Песочная терапия'], d: ['Құммен сурет салу баланы тыныштандырады және қол моторикасын дамытады.', 'Рисование песком успокаивает и развивает мелкую моторику.'] },
+    { k: 'speech', a: 'speech', c: TE, n: ['Логопед', 'Логопед'], d: ['Дыбыстарды дұрыс айтуға және сөйлеу тілін дамытуға көмектеседі.', 'Помогает правильно произносить звуки и развивать речь.'] },
+    { k: 'dance', a: 'dance', c: BL, n: ['Хореография', 'Хореография'], d: ['Би, ырғақ сезімі және әдемі қимыл.', 'Танцы, чувство ритма и красивые движения.'] }] },
+  infrastructure: { lead: ['Балалар ойнайтын, оқитын және демалатын орындар.', 'Места, где дети играют, учатся и отдыхают.'], items: [
+    { k: 'salt', a: 'salt', c: BL, n: ['Тұз шахтасы', 'Соляная шахта'], d: ['Қабырғалары тұзбен қапталған бөлме.', 'Комната с соляными стенами.'] },
+    { k: 'rooms', a: 'blocks', c: YE, n: ['Топ бөлмелері', 'Групповые комнаты'], d: ['Ойын, сабақ және ұйқы аймақтары.', 'Зоны для игр, занятий и сна.'] },
+    { k: 'dining', a: 'bowl', c: OR, n: ['Асхана', 'Столовая'], d: ['Күніне төрт рет тамақ.', 'Питание четыре раза в день.'] },
+    { k: 'hall', a: 'music', c: PK, n: ['Акт залы', 'Актовый зал'], d: ['Ертеңгіліктер мен мерекелер өтетін зал.', 'Зал для утренников и праздников.'] },
+    { k: 'yard', a: 'house', c: TE, n: ['Аула және ойын алаңы', 'Двор и игровая площадка'], d: ['Күнделікті серуенге арналған орын.', 'Место для ежедневных прогулок.'] },
+    { k: 'med', a: 'medical', c: VI, n: ['Медициналық кабинет', 'Медицинский кабинет'], d: ['Балалардың денсаулығын бақылау.', 'Наблюдение за здоровьем детей.'] }] },
+  events: { lead: ['Балабақшадағы мерекелер, байқаулар мен саяхаттар.', 'Праздники, конкурсы и поездки детского сада.'], items: [
+    { k: 'ny', a: 'tree', c: TE, n: ['Жаңа жыл', 'Новый год'], d: ['Костюмдер, шырша және хоровод.', 'Костюмы, ёлка и хоровод.'] },
+    { k: 'concert', a: 'music', c: PK, n: ['Есеп беру концерті', 'Отчётный концерт'], d: ['Балалар жыл бойы үйренгенін көрсетеді.', 'Дети показывают, чему научились за год.'] },
+    { k: 'trip', a: 'bus', c: BL, n: ['Саяхат', 'Экскурсии'], d: ['Топпен бірге танымдық сапарлар.', 'Познавательные поездки вместе с группой.'] },
+    { k: 'contest', a: 'cup', c: VI, n: ['Байқаулар', 'Конкурсы'], d: ['Қатысу және жетістіктер.', 'Участие и награды.'] },
+    { k: 'summer', a: 'sun', c: OR, n: ['Жазғы сауықтыру', 'Летнее оздоровление'], d: ['Ашық аудадағы ойындар.', 'Игры на свежем воздухе.'] }] },
+};
+const STEPS = [
+  { a: 'folder', n: ['Кезекке тұру', 'Встаньте в очередь'], d: ['Баланы eGov.kz порталы арқылы кезекке қойып, жолдама алыңыз.', 'Поставьте ребёнка в очередь на eGov.kz и получите направление.'], l: ['https://egov.kz', 'eGov.kz'] },
+  { a: 'speech', n: ['Бізбен байланысу', 'Свяжитесь с нами'], d: ['Бос орындарды сұрап, балабақшаны көретін уақытты келісіңіз.', 'Узнайте о свободных местах и договоритесь, когда прийти посмотреть сад.'], l: ['#contact', null] },
+  { a: 'house', n: ['Құжаттарды тапсыру', 'Принесите документы'], d: ['Әдетте өтініш, туу туралы куәлік, медициналық құжаттар мен екпе паспорты керек.', 'Обычно нужны заявление, свидетельство о рождении, медицинские документы и прививочный паспорт.'] },
+];
+const VALUES = [
+  { a: 'chick', c: YE, n: ['Мейірім', 'Забота'], d: ['Бала өзін қауіпсіз және жақсы көретін ортада сезінеді.', 'Ребёнок чувствует себя в безопасности и знает, что его любят.'] },
+  { a: 'blocks', c: BL, n: ['Ойын арқылы даму', 'Развитие через игру'], d: ['Жаңа дағдыны бала ойнап жүріп үйренеді.', 'Новым навыкам дети учатся, пока играют.'] },
+  { a: 'robot', c: VI, n: ['Заманауи білім', 'Современные занятия'], d: ['Робототехника мектепке дейін-ақ басталады.', 'Робототехника начинается ещё до школы.'] },
+  { a: 'medical', c: TE, n: ['Денсаулық', 'Здоровье'], d: ['Тұз шахтасы және күніне төрт рет тамақ.', 'Соляная шахта и четырёхразовое питание.'] },
+];
+const NEWS = [
+  { a: 'tree', c: TE, d: '2026-12-25', n: ['Жаңа жылдық ертеңгілік', 'Новогодний утренник'], x: ['Балалар эльф костюмдерін киіп, шырша жанында ән айтып, билеп берді.', 'Дети в костюмах эльфов пели и танцевали у ёлки.'] },
+  { a: 'robot', c: VI, d: '2026-12-10', n: ['Робототехника сабағы', 'Занятие по робототехнике'], x: ['Жаңалық осылай көрінеді: тақырып, күні, мәтін және фото.', 'Так будет выглядеть новость: заголовок, дата, текст и фото.'] },
+  { a: 'bowl', c: OR, d: '2026-12-01', n: ['Желтоқсан айының ас мәзірі', 'Меню на декабрь'], x: ['Мәзірді осы жерде де, Instagram-да да жариялауға болады.', 'Меню можно публиковать и здесь, и в Instagram.'] },
+];
+const ATT = [
+  ['education-description', 'Білім беру ұйымының сипаттамасы', 'Описание организации образования', 'Устав организации', 'Уведомление о начале деятельности'],
+  ['material-support', 'Материалдық-техникалық қамтамасыз ету', 'Материально-техническое оснащение', 'Перечень оборудования', 'Сертификаты на мебель'],
+  ['learning-resources', 'Оқу-әдістемелік және ақпараттық ресурстар', 'Учебно-методические и информационные ресурсы', 'Учебно-методический комплекс'],
+  ['children-enrollment', 'Тәрбиеленушілер контингенті', 'Контингент воспитанников', 'Приказы о зачислении'],
+  ['staff-analysis', 'Кадрлық құрамға талдау', 'Анализ кадрового состава', 'Штатное расписание', 'Курсы повышения квалификации'],
+  ['methodical-work', 'Оқу-әдістемелік жұмыс', 'Учебно-методическая работа', 'Годовой план', 'Режим дня', 'Циклограмма'],
+  ['self-assessment', 'Өзін-өзі бағалау', 'Самооценка', 'Протокол самооценки'],
+  ['children-assessment', 'Тәрбиеленушілер білімін бағалау', 'Оценка знаний воспитанников', 'Сводный отчёт методиста'],
+  ['parent-work', 'Ата-аналармен жұмыс', 'Работа с родителями', 'Протоколы родительских собраний', 'План мероприятий'],
+  ['children-achievements', 'Тәрбиеленушілердің жетістіктері', 'Достижения воспитанников', 'Сертификаты и дипломы'],
+  ['teacher-documents', 'Тәрбиешілер құжаты', 'Документы воспитателей', 'Дипломы педагогов'],
+];
+const YEARS = ['2026-2027', '2025-2026', '2024-2025'];
+const STAFF = [['people', PK, 'Меңгеруші', 'Заведующая'], ['folder', OR, 'Әдіскер', 'Методист'], ['chick', YE, 'Тәрбиеші', 'Воспитатель'], ['speech', TE, 'Логопед', 'Логопед'], ['dance', BL, 'Хореограф', 'Хореограф'], ['robot', VI, 'Робототехника педагогі', 'Педагог по робототехнике']];
+
+/* ---------- мелкие части ---------- */
+const word = `<span class="wm" translate="no">zaman<br>bala</span>`;
+const brand = () => `<a class="brand" href="#home" aria-label="${t(NAME)}">${word}${kid()}</a>`;
+const langBox = () => `<div class="lang" role="group" aria-label="Тіл / Язык">${map([['kk', 'ҚАЗ'], ['ru', 'РУС']], ([k, n]) => `<button data-lang="${k}" aria-pressed="${S.lang === k}">${n}</button>`)}</div>`;
+const menu = (page) => `<ul class="menu">${map(MENU, ([k, sub]) => `<li class="${sub ? 'sub' : ''}"><a href="#${k}" ${(sub || [k]).includes(page) ? 'aria-current="page"' : ''}>${t(NAV[k])}</a>${sub ? `<ul>${map(sub, (s) => `<li><a href="#${s}">${t(NAV[s])}</a></li>`)}</ul>` : ''}</li>`)}</ul>`;
+const burger = () => `<button class="burger" aria-expanded="false" aria-controls="nav">${L('Мәзір', 'Меню')}</button>`;
+const btn = (to, txt, cls = '') => `<a class="btn ${cls}" href="${to}"${to[0] === '#' ? '' : ' target="_blank" rel="noopener"'}>${txt}</a>`;
+const pic = (a, c, cls = '') => `<div class="pic ${cls}" style="--c:${c}">${art(a)}</div>`;
+const fdate = (d) => { const [y, m, n] = d.split('-').map(Number); return L(`${n} ${['қаңтар', 'ақпан', 'наурыз', 'сәуір', 'мамыр', 'маусым', 'шілде', 'тамыз', 'қыркүйек', 'қазан', 'қараша', 'желтоқсан'][m - 1]} ${y}`, `${n} ${['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'][m - 1]} ${y}`); };
+const allNews = () => [...S.extraNews, ...NEWS];
+const newsCard = (x, i) => `<a class="ncard" href="#news-${i + 1}">${pic(x.a, x.c)}<div><time>${fdate(x.d)}</time><h3>${esc(t(x.n))}</h3></div></a>`;
+const steps = () => `<ol class="steps">${map(STEPS, (s) => `<li>${art(s.a)}<div><h3>${t(s.n)}</h3><p>${t(s.d)}</p>${s.l ? `<a href="${s.l[0]}"${s.l[1] ? ' target="_blank" rel="noopener"' : ''}>${s.l[1] || t(NAV.contact)}</a>` : ''}</div></li>`)}</ol>`;
+const contacts = () => `<dl class="cont">
+  <div><dt>${L('Мекенжай', 'Адрес')}</dt><dd>${t(ADDR)}</dd></div>
+  <div><dt>Instagram</dt><dd><a href="${INSTA}" target="_blank" rel="noopener">@zamanbala.aktau</a></dd></div>
+  <div><dt>${L('Телефон және WhatsApp', 'Телефон и WhatsApp')}</dt><dd class="todo">${L('нөмірді қосамыз', 'добавим ваш номер')}</dd></div>
+  <div><dt>${L('Жұмыс уақыты', 'Время работы')}</dt><dd class="todo">${L('нақтылаймыз', 'уточним')}</dd></div></dl>`;
+const mapBox = () => `<a class="map" href="${MAP}" target="_blank" rel="noopener"><svg viewBox="0 0 600 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="m0" d="M0 0h600v380H0z"/><path class="m1" d="M0 0h120q40 90-10 170T90 380H0z"/><g class="m2"><path d="M170 30h110v80H170zM310 30h120v80H310zM460 30h110v80H460zM170 150h110v90H170zM460 150h110v90H460zM170 280h110v70H170zM310 280h120v70H310zM460 280h110v70H460z"/></g><path class="m3" d="M310 150h120v90H310z"/></svg><span class="pin">${art('house')}<b>${t(ADDR)}</b></span><span class="btn">${L('2ГИС-те ашу', 'Открыть в 2ГИС')}</span></a>`;
+
+/* ---------- внутренние страницы ---------- */
+const P = {
+  about: () => Theme.head('about', t(NAV.about), L('Мұнда балалар ойнап жүріп үйренеді.', 'Здесь дети учатся, пока играют.'), 'house', PK) + `
+    <section class="sec"><div class="wrap two"><div class="prose"><h2>${L('Заман Бала — бүгінгі күннің баласы', '«Заман Бала» — ребёнок своего времени')}</h2>
+      <p>${L('Біз Ақтаудың 17 шағын ауданындамыз. Қазақ және орыс топтары бар. Балалар робототехникамен айналысады, логопедке барады, би билейді және тұз шахтасында тынығады.', 'Мы находимся в 17 микрорайоне Актау. У нас есть казахские и русские группы. Дети занимаются робототехникой, ходят к логопеду, танцуют и отдыхают в соляной шахте.')}</p>
+      <p>${btn('#infrastructure', L('Бөлмелерді көру', 'Посмотреть помещения'))}</p></div>
+      <div class="facts"><h2>${L('Ұйым туралы мәлімет', 'Сведения об организации')}</h2><dl>${map([[L('Атауы', 'Название'), t(NAME)], [L('Мекенжай', 'Адрес'), t(ADDR)], [L('Топтар', 'Группы'), GROUPS.map((g) => t(g.n)).join(', ')], [L('Заңды тұлға, БСН', 'Юрлицо, БИН'), 0], [L('Хабарлама нөмірі', 'Номер уведомления'), 0]], ([a, b]) => `<div><dt>${a}</dt><dd ${b ? '' : 'class="todo"'}>${b || L('сізден аламыз', 'получим от вас')}</dd></div>`)}</dl></div></div></section>
+    <section class="sec tint"><div class="wrap"><h2>${L('Біз үшін не маңызды', 'Что для нас важно')}</h2><div class="vals">${map(VALUES, (v) => `<div>${pic(v.a, v.c)}<h3>${t(v.n)}</h3><p>${t(v.d)}</p></div>`)}</div></div></section>`,
+  founder: () => Theme.head('founder', t(NAV.founder), L('Балабақшаны ашқан адамның тарихы.', 'История человека, который открыл сад.'), 'star', YE) + `
+    <section class="sec"><div class="wrap two"><div class="pic portrait" style="--c:${PK}">${art('people')}</div><div class="prose"><h2 class="todo">${L('Аты-жөні', 'Имя и фамилия')}</h2>
+      <p>${L('Мұнда негізін қалаушының портреті, өзі туралы әңгімесі және жылдар бойынша жолы болады.', 'Здесь будут портрет основателя, рассказ о себе и путь по годам.')}</p>
+      <ul class="path">${map([[L('Басы', 'Начало'), L('Білімі мен алғашқы жұмысы', 'Образование и первая работа')], [L('Идея', 'Идея'), L('Балабақша ашу туралы шешім', 'Решение открыть детский сад')], [L('Бүгін', 'Сегодня'), L('«Заман Бала» Ақтауда жұмыс істейді', '«Заман Бала» работает в Актау')]], ([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`)}</ul></div></div></section>`,
+  team: () => Theme.head('team', t(NAV.team), L('Балалармен күн сайын бірге жүретін адамдар.', 'Люди, которые каждый день рядом с детьми.'), 'people', TE) + `
+    <section class="sec"><div class="wrap"><div class="staff">${map(STAFF, ([a, c, k, r]) => `<article>${pic(a, c)}<h3>${L(k, r)}</h3><p class="todo">${L('Аты-жөні, білімі, өтілі және фото', 'Имя, образование, стаж и фото')}</p></article>`)}</div></div></section>`,
+  groups: () => Theme.head('groups', t(NAV.groups), L('Төрт топ. Қазақ және орыс тілдерінде.', 'Четыре группы. На казахском и русском языках.'), 'blocks', GR) + `
+    <section class="sec"><div class="wrap">${Theme.groups()}<p class="cta">${btn('#contact', L('Бос орынды сұрау', 'Узнать о свободных местах'))}</p></div></section>`,
+  news: () => Theme.head('news', t(NAV.news), L('Балабақшада не болып жатыр.', 'Что происходит в детском саду.'), 'star', YE) + `<section class="sec"><div class="wrap"><div class="news">${map(allNews(), newsCard)}</div></div></section>`,
+  parents: () => Theme.head('parents', t(NAV.parents), L('Балабақшаға түсу, кеңес алу және құжаттар.', 'Поступление, консультации и документы.'), 'folder', OR) + `
+    <section class="sec"><div class="wrap"><h2>${L('Балабақшаға қалай түсуге болады', 'Как поступить в детский сад')}</h2>${steps()}</div></section>
+    <section class="sec tint"><div class="wrap two"><div class="prose"><h2>${L('Консультативтік пункт', 'Консультативный пункт')}</h2><p>${L('Тәрбие, даму және балабақшаға үйрену туралы сұрақтарыңызға педагогтар мен логопед жауап береді.', 'Педагоги и логопед ответят на вопросы о воспитании, развитии и привыкании к саду.')}</p>${btn('#contact', L('Жазылу', 'Записаться'))}</div>
+    <div class="prose"><h2>${L('Аттестация құжаттары', 'Документы аттестации')}</h2><p>${L('Барлық ресми құжаттар бөлімдер мен оқу жылдары бойынша жиналған.', 'Все официальные документы собраны по разделам и учебным годам.')}</p>${btn('#attestation', L('Құжаттарды ашу', 'Открыть документы'))}</div></div></section>`,
+  attestation: () => Theme.head('attestation', t(NAV.attestation), L('Құжаттар бөлімдер мен оқу жылдары бойынша.', 'Документы по разделам и учебным годам.'), 'folder', VI) + `
+    <section class="sec"><div class="wrap"><ol class="att">${map(ATT, (a) => `<li><a href="#att-${a[0]}">${L(a[1], a[2])}</a></li>`)}</ol></div></section>`,
+  contact: () => Theme.head('contact', t(NAV.contact), L('Келіп, балабақшаны өз көзіңізбен көріңіз.', 'Приходите и посмотрите сад своими глазами.'), 'house', TE) + `<section class="sec"><div class="wrap two">${contacts()}${mapBox()}</div></section>`,
+  admin: () => Theme.head('admin', L('Басқару панелі', 'Панель управления'), L('Қызметкерлер сайтты өздері жаңартады. Нақты сайтта кіру құпиясөзбен қорғалады.', 'Сотрудники обновляют сайт сами. На рабочем сайте вход будет по паролю.'), 'folder', BL) + `
+    <section class="sec"><div class="wrap two"><div class="prose"><h2>${L('Не өзгертуге болады', 'Что можно менять')}</h2><ul class="path">${map([[NAV.attestation, L('PDF, Word, Excel және фото жүктеу', 'загрузка PDF, Word, Excel и фото')], [['Фото', 'Фото'], L('бөлмелер, үйірмелер, мерекелер', 'помещения, кружки, праздники')], [NAV.news, L('жазу, түзету, өшіру', 'написать, исправить, удалить')], [NAV.team, L('аты-жөні, білімі, портрет', 'имя, образование, портрет')], [['Баптаулар', 'Настройки'], L('негізін қалаушы және тіркелгілер', 'основатель и учётные записи')]], ([a, b]) => `<li><b>${t(a)}</b><span>${b}</span></li>`)}</ul></div>
+    <form class="facts" id="nform"><h2>${L('Жаңалық қосып көріңіз', 'Попробуйте добавить новость')}</h2><label for="nt">${L('Тақырып', 'Заголовок')}</label><input id="nt" required maxlength="90"><label for="nx">${L('Мәтін', 'Текст')}</label><textarea id="nx" rows="4" required maxlength="800"></textarea><button class="btn">${L('Жариялау', 'Опубликовать')}</button><p class="note">${L('Жаңалық тек сіздің экраныңызда, бет жаңартылғанша көрінеді.', 'Новость увидите только вы, до обновления страницы.')}</p></form></div></section>`,
+};
+for (const pg of Object.keys(ALBUMS)) P[pg] = () => {
+  const A = ALBUMS[pg], list = S.album ? A.items.filter((x) => x.k === S.album) : A.items;
+  return Theme.head(pg, t(NAV[pg]), t(A.lead), A.items[0].a, A.items[0].c) + `<section class="sec"><div class="wrap">
+    <div class="chips"><button data-album="" aria-pressed="${!S.album}">${L('Барлығы', 'Все')}</button>${map(A.items, (x) => `<button data-album="${x.k}" aria-pressed="${S.album === x.k}">${t(x.n)}</button>`)}</div>
+    <div class="rooms">${map(list, (x) => `<article class="room" style="--c:${x.c}"><div class="rh"><h2>${t(x.n)}</h2><p>${t(x.d)}</p></div><div class="shots">${map([0, 1, 2], (i) => `<button class="shot s${i}" data-zoom="${x.a}" data-c="${x.c}" data-n="${t(x.n)}" aria-label="${t(x.n)}, ${L('фото', 'фото')} ${i + 1}">${art(x.a)}</button>`)}</div></article>`)}</div>
+    <p class="note">${L('Суреттердің орнына балабақшаның фотолары қойылады.', 'Вместо рисунков встанут ваши фотографии.')}</p></div></section>`;
+};
+const attPage = (slug) => {
+  const a = ATT.find((x) => x[0] === slug); if (!a) return P.attestation();
+  const y = S.year[slug] || YEARS[0], docs = y === YEARS[2] ? [] : a.slice(3);
+  return Theme.head('attestation', L(a[1], a[2]), '', 'folder', VI) + `<section class="sec"><div class="wrap"><p><a href="#attestation">${L('Барлық бөлімдер', 'Все разделы')}</a></p>
+    <div class="chips">${map(YEARS, (v) => `<button data-year="${v}" data-slug="${slug}" aria-pressed="${v === y}">${v}</button>`)}</div>
+    ${docs.length ? `<details class="docs" open><summary>${L('Құжаттар', 'Документы')} (${docs.length})</summary><ul>${map(docs, (d) => `<li>${art('folder')}<span>${d}</span><em>PDF</em></li>`)}</ul></details><p class="note">${L('Құжат атаулары — үлгі.', 'Названия документов показаны для примера.')}</p>` : `<p class="empty">${L('Бұл жылға құжат әлі жүктелмеген.', 'За этот год документы ещё не загружены.')}</p>`}</div></section>`;
+};
+const newsPage = (n) => { const x = allNews()[n - 1]; if (!x) return P.news();
+  return Theme.head('news', esc(t(x.n)), fdate(x.d), x.a, x.c) + `<section class="sec"><div class="wrap prose"><p class="big">${esc(t(x.x))}</p><p><a href="#news">${L('Барлық жаңалықтар', 'Все новости')}</a></p></div></section>`; };
+
+/* ---------- запуск ---------- */
+let last = null;
+function render(keep) {
+  const h = location.hash.slice(1) || 'home', y = scrollY;
+  if (h !== last) S.album = S.nextAlbum || null; S.nextAlbum = null;
+  let page = h, body;
+  if (h.startsWith('att-')) { body = attPage(h.slice(4)); page = 'attestation'; }
+  else if (/^news-\d+$/.test(h)) { body = newsPage(+h.slice(5)); page = 'news'; }
+  else if (P[h]) body = P[h](); else { page = 'home'; body = Theme.home(); }
+  document.documentElement.lang = S.lang; document.body.dataset.page = page;
+  document.title = (page === 'home' ? '' : t(NAV[page]) + ' — ') + t(NAME);
+  document.getElementById('app').innerHTML = Theme.shell(`<main id="main" tabindex="-1">${body}</main>`, page);
+  scrollTo({ top: keep ? y : 0, behavior: 'instant' }); last = h;
+  Theme.after?.(page);
+}
+addEventListener('hashchange', () => { if (location.hash === '#main') return; render(); });
+addEventListener('click', (e) => {
+  const q = (s) => e.target.closest(s); let b;
+  if ((b = q('[data-lang]'))) { S.lang = b.dataset.lang; try { localStorage.setItem('zb-lang', S.lang); } catch (x) {} render(true); }
+  else if ((b = q('[data-album]'))) { S.album = b.dataset.album || null; const k = b.dataset.album; render(true); document.querySelector(`.chips [data-album="${k}"]`)?.focus({ preventScroll: true }); }
+  else if ((b = q('[data-year]'))) { S.year[b.dataset.slug] = b.dataset.year; const k = b.dataset.year; render(true); document.querySelector(`[data-year="${k}"]`)?.focus({ preventScroll: true }); }
+  else if ((b = q('[data-zoom]'))) { const d = document.getElementById('zoom'); d.innerHTML = `<div class="pic" style="--c:${b.dataset.c}">${art(b.dataset.zoom)}</div><p>${b.dataset.n}</p><button class="btn" data-close>${L('Жабу', 'Закрыть')}</button>`; d.showModal(); }
+  else if (q('[data-close]') || e.target.id === 'zoom') document.getElementById('zoom').close();
+  else if ((b = q('.burger'))) { const o = document.body.classList.toggle('open'); b.setAttribute('aria-expanded', o); }
+  else if ((b = q('[data-go]'))) { S.nextAlbum = b.dataset.go; }
+  if (q('a[href^="#"]')) document.body.classList.remove('open');
+});
+addEventListener('keydown', (e) => { if (e.key === 'Escape') document.body.classList.remove('open'); });
+addEventListener('submit', (e) => { if (e.target.id !== 'nform') return; e.preventDefault();
+  const n = document.getElementById('nt').value.trim(), x = document.getElementById('nx').value.trim(); if (!n || !x) return;
+  const d = new Date(), p = (v) => String(v).padStart(2, '0');
+  S.extraNews.unshift({ a: 'star', c: PK, d: `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`, n: [n, n], x: [x, x] }); location.hash = 'news'; });
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Тема 2 «Один день»: «заман» — это время. Главная идёт по часам, фон меняется от утра к вечеру. */
+const hour = (h, s1, s2, title, body, cls = '') => `<section class="hour ${cls}" data-h="${h}" style="--s1:${s1};--s2:${s2}"><div class="wrap"><div class="hr">${h}</div><div><h2>${title}</h2>${body}</div></div></section>`;
+const scene = `<svg class="scene" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle cx="1010" cy="170" r="92" fill="#fff2b0"/><circle cx="1010" cy="170" r="66" fill="#ffd84d"/>
+<path d="M0 300h1440v320H0z" fill="#3da3cf"/><path d="M0 330q60-14 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0v290H0z" fill="#2f8fbd"/><path d="M880 352h260M930 380h160M960 408h100" stroke="#ffe89a" stroke-width="9" stroke-linecap="round"/>
+<path d="M0 250l90-12 60 30 90-8 50 46 80 12 40 60 90 40v202H0z" fill="#f3d9b1"/><path d="M0 290l110 4 60 36 90 0 60 50 90 24 60 60v156H0z" fill="#e3b985"/><path d="M0 350l130 8 90 40 110 30 70 60v132H0z" fill="#cf9a66"/>
+<path d="M0 520q360-90 760-40t680-30v170H0z" fill="#ffd98c"/><path d="M0 570q420-60 800-20t640-20v90H0z" fill="#f7c568"/>
+<g transform="translate(560 262) scale(1.28)">${O.house}</g><g fill="#4fae5a"><circle cx="540" cy="478" r="34"/><circle cx="508" cy="492" r="24"/><circle cx="848" cy="480" r="30"/></g></svg>`;
+const Theme = {
+  shell: (main, page) => `<header class="top"><div class="wrap">${brand()}<svg class="clock" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#ffd84d" stroke="#1c2458" stroke-width="7"/><line id="hh" x1="50" y1="50" x2="50" y2="29" stroke="#1c2458" stroke-width="8"/><line id="mm" x1="50" y1="50" x2="50" y2="18" stroke="#c22f74" stroke-width="5"/></svg><span class="now" id="now" aria-hidden="true">08:00</span><nav id="nav" class="navbox">${menu(page)}</nav>${langBox()}${burger()}</div></header>${main}
+  <footer class="foot night"><div class="wrap" style="padding-top:56px"><div class="fl"><div>${brand()}<p style="margin-top:16px">${t(NAME)}<br>${t(ADDR)}</p></div>${map([['about', 'founder', 'team', 'infrastructure'], ['groups', 'clubs', 'events', 'news'], ['parents', 'attestation', 'contact', 'admin']], (c) => `<ul>${map(c, (k) => `<li><a href="#${k}">${t(NAV[k])}</a></li>`)}</ul>`)}</div><div class="fb"><span>© 2026 ${t(NAME)}</span><a href="${INSTA}" target="_blank" rel="noopener">Instagram</a></div></div></footer>`,
+  head: (p, h, lead, a) => `<section class="phead"><div class="wrap"><div><h1>${h}</h1><p>${lead}</p></div>${art(a)}</div></section>`,
+  groups: () => `<div class="gl">${map(GROUPS, (g) => `<article>${pic(g.a, { [YE]: '#ffb27a', [PK]: '#ffe08a', [VI]: '#cdebf8', [BL]: '#8f74d6' }[g.c])}<h3>${t(g.n)}</h3><p>${t(g.m)}</p></article>`)}</div><p class="note">${t(ASK)}.</p>`,
+  home: () => `<section class="hero" data-h="08:00">${scene}<div class="wrap"><h1>${L('Заман Баладағы бір күн', 'Один день в «Заман Бала»')}</h1><p class="lead">${L('Төмен түсіріңіз: таңғы қоштасудан кешкі кездесуге дейін балаңыз не істейтінін көресіз.', 'Листайте вниз и посмотрите, чем занят ребёнок с утра и до встречи с вами вечером.')}</p>${btn('#contact', L('Келіп көру', 'Прийти посмотреть'))}</div>${kid()}</section>
+  ${hour('08:30', '#ffe3b3', '#fff1cf', L('Бала өз тобына келеді', 'Ребёнок приходит в свою группу'), Theme.groups())}
+  ${hour('10:00', '#fff1cf', '#c9ecfb', L('Сабақтар мен үйірмелер', 'Занятия и кружки'), `<div class="lst">${map(ALBUMS.clubs.items, (x) => `<a href="#clubs" data-go="${x.k}">${pic(x.a, x.c)}<div><h3>${t(x.n)}</h3><p>${t(x.d)}</p></div></a>`)}</div>`)}
+  ${hour('12:30', '#c9ecfb', '#9fdcf7', L('Күніне төрт рет тамақ', 'Едим четыре раза в день'), `<ol class="meals">${map([['Таңғы ас', 'Завтрак', 'bowl'], ['Екінші таңғы ас', 'Второй завтрак', 'apple'], ['Түскі ас', 'Обед', 'bowl'], ['Бесін ас', 'Полдник', 'milk']], ([k, r, a]) => `<li>${art(a)}${L(k, r)}</li>`)}</ol>${btn(INSTA, L('Мәзірді Instagram-нан көру', 'Смотреть меню в Instagram'))}`)}
+  ${hour('14:30', '#9fdcf7', '#ffe08a', L('Ойын, демалыс және тұз шахтасы', 'Игры, отдых и соляная шахта'), `<div class="tiles">${map(ALBUMS.infrastructure.items, (x) => `<a href="#infrastructure" data-go="${x.k}">${pic(x.a, x.c)}${t(x.n)}</a>`)}</div>`)}
+  ${hour('16:00', '#ffe08a', '#ffab85', L('Мерекелер мен жаңалықтар', 'Праздники и новости'), `<div class="news">${map(allNews().slice(0, 3), newsCard)}</div><p class="cta">${btn('#events', L('Барлық іс-шаралар', 'Все мероприятия'))}</p>`)}
+  ${hour('18:00', '#ffab85', '#f7a3b8', L('Ата-анасы келді', 'Пришли родители'), `<p>${L('Келесі жолы сіздің балаңызды күтеміз. Балабақшаға түсу үш қадамнан тұрады.', 'В следующий раз ждём вашего ребёнка. Чтобы поступить, нужно три шага.')}</p>${steps()}`)}
+  ${hour('19:00', '#2b2f74', '#141a42', L('Бізді қалай табуға болады', 'Как нас найти'), `<div class="two">${contacts()}${mapBox()}</div><p class="note">${L('Күн тәртібінің уақыты — үлгі, нақты кестеңізді қоямыз.', 'Время в распорядке дня указано для примера, поставим ваш график.')}</p>`, 'night')}`,
+  after() {
+    clearTimeout(Theme.tm); const f = () => { const now = document.getElementById('now'); if (!now) return; let h = '08:00'; document.querySelectorAll('[data-h]').forEach((s) => { if (s.getBoundingClientRect().top < innerHeight * 0.45) h = s.dataset.h; });
+      if (now.textContent === h && Theme.set) return; Theme.set = 1; now.textContent = h; const [a, b] = h.split(':').map(Number);
+      document.getElementById('hh').style.transform = `rotate(${(a % 12) * 30 + b / 2}deg)`; document.getElementById('mm').style.transform = `rotate(${b * 6}deg)`; };
+    Theme.set = 0; f(); if (!Theme.on) { Theme.on = 1; addEventListener('scroll', f, { passive: true }); }
+  },
+};
+
+render();
+</script></body></html>
